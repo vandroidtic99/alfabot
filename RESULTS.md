@@ -52,6 +52,10 @@ Live v1 record before replacement (2026-12-15): rating 958 (rd 71),
 
 [alfabot](https://battle.training/bots/alfabot) on the public ladder
 since 2026-12-14. Version v2 uploaded 2026-12-15 (smoke test passed,
-active). v1 finished at rating 958 over 24 ranked sets (6W–10L–8D);
-house-starter rating 866 at upload time. This section will be updated
-once 100 ranked sets are complete.
+active).
+
+**100 ranked sets complete — verified live 2026-12-18 09:05 WIB:**
+101 total ranked sets (v1: 24 sets, 6W–10L–8D; v2: 77 sets,
+32W–23L–22D), rating **1354** (rd 40), rank 203/500 on the public
+armor ladder, 0 timeouts / 0 exceptions. House-starter rating at the
+same check: **853** — alfabot is rated well above house-starter.
